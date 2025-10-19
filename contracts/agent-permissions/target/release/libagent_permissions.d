@@ -1,0 +1,1 @@
+/Users/yogeshkawadkar/Desktop/rave/hyperyield/contracts/agent-permissions/target/release/libagent_permissions.rlib: /Users/yogeshkawadkar/Desktop/rave/hyperyield/contracts/agent-permissions/src/lib.rs

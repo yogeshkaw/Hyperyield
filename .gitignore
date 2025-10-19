@@ -1,0 +1,243 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node.js (for frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Next.js
+.next/
+out/
+.vercel
+.turbo
+
+# Production builds
+/build
+/dist
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+coverage/
+*.cover
+.hypothesis/
+
+# Docker
+docker-compose.override.yml
+*.env.docker
+
+# Rust (for smart contracts)
+/contracts/target/
+/contracts/**/*.rs.bk
+/contracts/Cargo.lock
+
+# MultiversX
+/contracts/wasm/
+/contracts/output/
+*.wasm
+*.abi.json
+
+# IDE
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Keys and secrets
+*.pem
+*.key
+*.cert
+*.crt
+credentials.json
+secrets.json
+private_keys/
+wallets/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Cache
+.cache/
+*.cache
+
+# TypeScript
+*.tsbuildinfo
+
+# Pinecone
+.pinecone/
+
+# Redis dump
+dump.rdb
+appendonly.aof
+
+# PostgreSQL
+*.sql.backup
+pg_data/
+postgres_data/
+
+# Monitoring
+.prometheus/
+.grafana/
+
+# AI/ML models
+*.h5
+*.pkl
+*.joblib
+*.model
+models/
+checkpoints/
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# API documentation
+docs/_build/
+docs/.doctrees/
+
+# Temporary/redundant documentation
+**/CONTINUE_HERE.md
+**/FRONTEND_COMPLETE.md
+**/BACKEND_COMPLETION.md
+**/TESTING_GUIDE.md
+SESSION_SUMMARY_*.md
+TEMP_*.md
+
+# Certificates
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+
+# Local configuration
+config.local.json
+settings.local.json
+
+# Sentry
+.sentryclirc
+
+# Coverage reports
+coverage.xml
+*.cover
+.coverage.*
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Local development
+.local/
+local/
+
+# Blockchain data
+blockchain_data/
+node_data/
+
+# Deployment
+deployment/secrets/
+deployment/keys/
+*.tfstate
+*.tfstate.backup
+.terraform/

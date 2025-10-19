@@ -1,0 +1,16 @@
+[package]
+name = "agent-permissions-meta"
+version = "0.1.0"
+authors = ["HyperYield Team"]
+edition = "2021"
+publish = false
+
+[dependencies.multiversx-sc-meta]
+version = "0.62.0"
+
+[dependencies.agent-permissions]
+path = ".."
+
+[[bin]]
+name = "meta"
+path = "src/main.rs"

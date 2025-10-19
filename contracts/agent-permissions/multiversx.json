@@ -1,0 +1,8 @@
+{
+    "language": "rust",
+    "build-dbg": {
+        "wasm-symbols": true,
+        "wasm-opt": false,
+        "wasm-name-suffix": "dbg"
+    }
+}
